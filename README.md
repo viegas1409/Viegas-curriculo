@@ -42,16 +42,7 @@ A ideia é transformar um processo muitas vezes engessado (criar currículo) em 
 
 👉 https://criadocurriculo.netlify.app/
 
-*(se publicar no GitHub Pages, isso aqui sobe MUITO o nível do projeto)*
-
-## 📌 Possíveis melhorias
-
-- Salvamento em nuvem
-- Login de usuários
-- Templates adicionais
-- Integração com LinkedIn
-
 ## 📬 Contato
 
 - GitHub: https://github.com/viegas1409
-- LinkedIn: (adicione aqui)
+
