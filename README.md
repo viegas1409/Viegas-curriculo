@@ -40,7 +40,7 @@ A ideia é transformar um processo muitas vezes engessado (criar currículo) em 
 
 ## 🌐 Acesse o projeto
 
-👉 https://seu-link-aqui.com
+👉 https://criadocurriculo.netlify.app/
 
 *(se publicar no GitHub Pages, isso aqui sobe MUITO o nível do projeto)*
 
